@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 test('Login test', async ({ page }) => {
   //Arrange
   await page.goto('https://www.edgewordstraining.co.uk/webdriver2/');
-
+  //A small change
   await page.getByRole('link', { name: 'Login To Restricted Area' }).click();
   //Act
   await page.getByRole('row', { name: 'User Name?' }).locator('#username').click();
